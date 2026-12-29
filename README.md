@@ -1,8 +1,10 @@
 # GuardianMesh
 
-### Ring detects events. GuardianMesh understands situations.
+**Three alerts. One incident. A decision the homeowner can inspect.**
 
-GuardianMesh is a privacy-first household intelligence layer for Ring. It correlates isolated device signals into situations, learns routines only from homeowner-confirmed outcomes, explains every risk contribution, and keeps consequential decisions with people.
+Motion at a quiet hour starts a case at **27**. A person appears at the same entrance and the score reaches **46**. Prolonged activity raises it to **89**. In this scripted demo, you can trace each change and see how the assessment would differ without a given signal.
+
+[Explore the demo](#the-memorable-demo) · [Run locally](#quick-start) · [Review the evidence](#verified-evidence) · [Limitations](#safety-and-current-limitations)
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
